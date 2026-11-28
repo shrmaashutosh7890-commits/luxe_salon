@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f1eb">
+<title>Salon — Your Beauty, Your Moment</title>
+<meta name="description" content="A considered salon experience. Explore services and request an appointment.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="#" aria-label="Salon home"><span class="mark">S</span><span data-brand>YOUR SALON</span></a>
+  <nav class="desktop-nav"><a href="#services">Services</a><a href="#story">Our approach</a><a href="#gallery">Gallery</a></nav>
+  <a class="button button-dark header-cta" href="#booking">Book a visit <span>↗</span></a>
+  <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="eyebrow-line"></span> THE ART OF FEELING YOUR BEST</p>
+    <h1>Your beauty.<br><em>Your moment.</em></h1>
+    <p class="hero-description">A little time for yourself. Thoughtful treatments, considered details, and beauty that feels entirely your own.</p>
+    <div class="hero-actions"><a class="button button-dark" href="#booking">Reserve your moment <span>↗</span></a><a class="text-link" href="#services">Explore services <span>↓</span></a></div>
+    <div class="hero-note"><span class="note-star">✳</span><span>YOUR TIME, BEAUTIFULLY SPENT</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-image" role="img" aria-label="Elegant salon styling inspiration"></div>
+    <div class="image-caption"><span>01 / THE EXPERIENCE</span><span>Beauty, at your pace.</span></div>
+    <div class="vertical-label">CAREFULLY CONSIDERED · PERSONALLY YOURS</div>
+  </div>
+  <div class="hero-index">01 <span></span> 04</div>
+</section>
+<div class="ticker"><div>GOOD HAIR DAYS <b>✳</b> MOMENTS OF SELF-CARE <b>✳</b> BEAUTY IN YOUR OWN WAY <b>✳</b> GOOD HAIR DAYS <b>✳</b> MOMENTS OF SELF-CARE <b>✳</b></div></div>
+<section class="section services-section" id="services">
+  <div class="section-heading"><div><p class="eyebrow">A LITTLE SOMETHING FOR YOU</p><h2>Find your <em>ritual.</em></h2></div><p>From a fresh new look to a moment of calm, discover the service that feels right for you.</p></div>
+  <div class="service-grid" id="service-grid"><div class="loading-line">Preparing the service menu…</div></div>
+</section>
+<section class="story-section" id="story">
+  <div class="story-image"></div>
+  <div class="story-copy"><p class="eyebrow">MORE THAN A VISIT</p><h2>Beauty is personal.<br><em>So are we.</em></h2><p>We believe the best beauty experiences start with listening. Every appointment is a chance to slow down, feel looked after, and leave feeling a little more like yourself.</p><a class="text-link" href="#booking">Let's make time for you <span>↗</span></a><div class="story-number">A more considered kind of care.</div></div>
+</section>
+<section class="section gallery-section" id="gallery">
+ <div class="section-heading"><div><p class="eyebrow">A LITTLE INSPIRATION</p><h2>The details <em>matter.</em></h2></div><p>Explore the mood. Make it your own.</p></div>
+ <div class="gallery-grid"><div class="gallery-tile gallery-one"><span>01 / SOFT & NATURAL</span></div><div class="gallery-tile gallery-two"><span>02 / THE FINISH</span></div><div class="gallery-tile gallery-three"><span>03 / YOUR MOMENT</span></div></div>
+ <p class="demo-note">Editorial imagery is for design preview only. Replace with approved salon photography before client launch.</p>
+</section>
+<section class="booking-section" id="booking">
+ <div class="booking-intro"><p class="eyebrow">YOUR NEXT LITTLE RESET</p><h2>Let's make a<br><em>date of it.</em></h2><p>Tell us what you have in mind. Send an appointment request and we'll take it from there.</p><div class="booking-side-note">A GOOD MOMENT<br>STARTS RIGHT HERE <span>↘</span></div></div>
+ <form class="booking-form" id="booking-form">
+   <div class="form-top"><span>APPOINTMENT REQUEST</span><span>01 — 02</span></div>
+   <div class="form-row"><label>Choose your service<select name="service_id" id="service-select" required><option value="">Select a service</option></select></label><label>Preferred date<input name="appointment_date" type="date" id="appointment-date" required></label></div>
+   <div class="form-row"><label>Preferred time<select name="appointment_time" required><option value="">Choose a time</option><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option></select></label><label>Your name<input name="customer_name" autocomplete="name" placeholder="Full name" required maxlength="120"></label></div>
+   <div class="form-row"><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label><label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="Your best contact number" required></label></div>
+   <label>Anything you'd like us to know? <span class="optional">(OPTIONAL)</span><textarea name="notes" rows="3" placeholder="A little note for our team…"></textarea></label>
+   <button class="button button-dark submit-button" type="submit">Request appointment <span>↗</span></button>
+   <p class="form-message" id="booking-message" role="status"></p><p class="form-disclaimer">Your request is not confirmed until the salon reviews it.</p>
+ </form>
+</section>
+<section class="closing"><p class="eyebrow">YOUR MOMENT IS WAITING</p><h2>Come as you are.<br><em>Leave feeling lovely.</em></h2><a class="button button-light" href="#booking">Make an appointment <span>↗</span></a></section>
+</main>
+<footer><a class="wordmark" href="#"><span class="mark">S</span><span data-brand>YOUR SALON</span></a><p>Thoughtful beauty. Your way.</p><a href="/admin" class="footer-admin">Admin sign-in</a><span>© <span id="year"></span> · Please personalize before launch</span></footer>
+<script src="/static/app.js"></script>
+</body></html>
